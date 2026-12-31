@@ -1,6 +1,7 @@
 # ================================
 # Name: 'a-umami-dashboard'/pyproject.toml
-# Author: 'a-matthew'/Mateusz A.
+# Source: https://github.com/a-mcorp/a-umami-dashboard
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Year: 2026
 # Comments: This project can be installed using placeholder information.
 # ================================
@@ -9,19 +10,19 @@
 
 [project]
 name = "a-umami-dashboard"
-version = "0.2.0"
+version = "1.0.0"
 authors = [
-    {name = "Mateusz A.", email = "Matthew.A@tutanota.com"},
+    {name = "a-matthew"},
 ]
 maintainers = [
-    {name = "Mateusz A.", email = "Matthew.A@tutanota.com"},
+    {name = "a-matthew"},
 ]
 description = "Display a (Umami) dashboard"
-keywords = ["Umami Cloud"]
+keywords = ["Umami", "Umami Cloud"]
 classifiers = [
     # How mature is this project? Common values are
     #   3 - Alpha
-    #   4 - Beta-
+    #   4 - Beta
     #   5 - Production/Stable
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -29,7 +30,7 @@ classifiers = [
     "Topic :: Software Development",
     "Operating System :: POSIX :: Linux",
 ]
-license = "GPL-3.0-or-later" # https://packaging.python.org/en/latest/guides/licensing-examples-and-user-scenarios/
+license = "AGPL-3.0-or-later" # https://packaging.python.org/en/latest/guides/licensing-examples-and-user-scenarios/
 # license-files = ["LICENSE" ]
 readme = "README.md"
 requires-python = ">=3.14"
@@ -46,11 +47,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/project-organization/project-name"
-Documentation = "https://github.com/project-organization/project-name"
-Repository = "https://github.com/project-organization/project-name.git"
-Issues = "https://github.com/project-organization/project-name/issues"
-Changelog = "https://github.com/project-organization/project-name/releases"
+Homepage = "https://github.com/a-mcorp/a-umami-dashboard"
+Documentation = "https://github.com/a-mcorp/a-umami-dashboard"
+Repository = "https://github.com/a-mcorp/a-umami-dashboard.git"
+Issues = "https://github.com/a-mcorp/a-umami-dashboard/issues"
+Changelog = "https://github.com/a-mcorp/a-umami-dashboard/releases"
 
 [tool.ruff]
 target-version = "py314" # py314

@@ -1,6 +1,7 @@
 [Desktop Entry]
 Type=Application
-Version=1.2
+Version=1.5
+X-AppImage-Version=1.0.0
 Name=AUD
 GenericName=A Umami Dashboard (AUD)
 Comment=Display (a) Umami dashboard
