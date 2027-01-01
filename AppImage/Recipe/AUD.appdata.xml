@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
 	<id>AUD</id>
-	<metadata_license>GPL-3.0</metadata_license>
-	<project_license>GPL-3.0</project_license>
+	<metadata_license>CC0-1.0</metadata_license>
+	<project_license>AGPL-3.0-or-later</project_license>
 	<name>A Umami Dashboard (AUD)</name>
 	<summary>Monitor (a) Umami dashboard</summary>
 	<description>
@@ -10,10 +10,10 @@
 			metrics.</p>
 	</description>
 	<launchable type="desktop-id">AUD.desktop</launchable>
-	<url type="homepage">https://github.com/a-matthew/a-umami-dashboard</url>
+	<url type="homepage">https://github.com/a-mcorp/a-umami-dashboard</url>
 	<screenshots>
 		<screenshot type="default">
-			<image>https://github.com/a-matthew/a-umami-dashboard</image>
+			<image>https://raw.githubusercontent.com/a-mcorp/a-umami-dashboard/trunk/docs/metric.png</image>
 		</screenshot>
 	</screenshots>
 	<provides>
