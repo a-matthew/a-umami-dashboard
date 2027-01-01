@@ -4,7 +4,7 @@
 Lots of information regarding the AppImage building process and specifications can be found under the AppImage project's [GitHub Wiki](https://github.com/AppImage/AppImageKit/wiki).
 - for AppImage recipes refer to: [Wiki/AppImages](https://github.com/AppImage/AppImageKit/wiki/AppImages) (not maintained)
 
-A detailed comparison of `AppImage types` is available at the official [AppImageSpec](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#appdir) repository.
+A detailed comparison of `AppImage types` is available at the official [AppImageSpec](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#image-format) repository.
 - for `type1` (?) refer to: [AppImageKit](https://github.com/AppImage/AppImageKit)
 - for `type2` refer to: [AppImageTool](https://github.com/AppImage/appimagetool)
 
@@ -46,7 +46,7 @@ The artifact's internal directory structure should resemble the following:
 
 ### Installation
 <!-- python-appimage -->
-`python-appimage`-based project examples may be found at [project's GitHub](https://github.com/niess/python-appimage/tree/master/applications).
+`python-appimage`-based project examples can be found on the [project's GitHub](https://github.com/niess/python-appimage/tree/master/applications).
 
 <!-- Venv -->
   - Windows

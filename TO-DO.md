@@ -10,3 +10,7 @@
 
 ## As an Operator, I want to change an API key without rebuilding the AppImage
 - Read `.env` from outside the AppImage.
+
+## As an Operator, I want a smaller AppImage
+- Replace `PySide6` with `PySide6-Essentials`, if the app works with it.
+- Find other ways to reduce the size (about 300 MiB as of 1.0.0), e.g. leaving out packages the app does not need to run.

@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!--
+    Name: 'a-umami-dashboard'/AppImage/Recipe/AUD.svg
+    Source: https://github.com/a-mcorp/a-umami-dashboard
+    SPDX-License-Identifier: AGPL-3.0-or-later
+    Year: 2026
+  -->
+  <title>A Umami Dashboard (AUD)</title>
+  <desc>Two overlapping circles, blue and yellow, with the letters A U D</desc>
   <defs>
     <circle id="blue-circle" cx="32" cy="24" r="18" />
     <circle id="yellow-circle" cx="32" cy="40" r="18" />

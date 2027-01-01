@@ -22,6 +22,7 @@
 - Shows the 10 most visited paths of each website, one page per website.
 - Works with self-hosted Umami and with Umami Cloud, with a selector between the two.
 - Time ranges: today, yesterday, the last 7 days and the last 30 days.
+- "Refresh" button, which loads the data again.
 - Can be built locally as an AppImage, then integrated through the .desktop file.
 
 </td>
@@ -36,10 +37,7 @@
 </tr>
 </table>
 
-### The Prototype
-The original version (0.2.0), running with Umami Cloud in June 2026. This is a prototype I wrote in 2 days just to develop my skills and see how the AppImage building process looks like firsthand.
-
-<img src="docs/appimage.png" alt="The original prototype running as an AppImage" width="800">
+The original version (0.2.0) is described in [docs/Prototype.md](docs/Prototype.md).
 
 ## Setup
 <table>

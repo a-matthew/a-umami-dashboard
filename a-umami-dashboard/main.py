@@ -6,7 +6,6 @@
 # Comments: No LLMs were used for the prototypes (<1.0.0). Version 1.0.0 has been slightly refactored using an LLM assistant.
 # I originally wrote this prototype on the night of the 5th of June as a simple dashboard 'concept' and then ran out of energy and tea.
 # Apparently the original version stopped working, because Umami Cloud's API now requires a Pro plan. Guess why the self-hosted option was added :)
-# This was my AppImage playground project, where I built my first (?) AppImage by hand.
 #
 # Quick references:
 # https://docs.umami.is/docs/cloud/api-key
@@ -183,7 +182,7 @@ def response_get(url: str, request_headers: dict, parameters: dict) -> Any:
         response.raise_for_status()
         json_response = response.json()
     except requests.exceptions.RequestException as e:
-        # Auto-generated: The library's own message may contain the API key, so only its type is shown.
+        # The library's own message could reveal the API key, hence the custom error.
         raise ApiError(
             f"No valid answer from Umami ({type(e).__name__}).\n"
             "Check the address in '.env' and the network."

@@ -12,17 +12,17 @@ Properly described PRs self-describe new Releases.
 <!--
 {story-title} - {story-url}:
 ### Added
-- 
+-
 ### Changed
-- 
+-
 ### Deprecated
-- 
+-
 ### Removed
-- 
+-
 ### Fixed
-- 
+-
 ### Security
-- 
+-
 --->
 
 ## Examples

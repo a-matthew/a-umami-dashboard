@@ -16,7 +16,7 @@ Template
 ### Security
 -->
 
-## [1.0.0] - 2026-12-31
+## [1.0.0] - 2027-01-01
 ### Added
 - Support for self-hosted Umami, with a selector between the self-hosted instance and Umami Cloud
 - Time range selector: today, yesterday, the last 7 days (default) and the last 30 days
@@ -38,7 +38,7 @@ Template
 - "Next" and "Previous" buttons switch pages in the direction they name
 - Code owners and the default pull request template are placed where GitHub reads them
 - AppImage desktop entry carries the name its metadata refers to
-- AppImage screenshot in `README.md`
+- AppImage screenshot of the prototype, moved from `README.md` to `docs/Prototype.md`
 
 ## [0.2.0] - 2026-06-07
 _Prototype, written by hand without an assistant._
