@@ -312,6 +312,7 @@ def window_build(
     combo_instance.addItems(list(instances))
     combo_time = QComboBox()
     combo_time.addItems(list(TIME_RANGES))
+    button_refresh = QPushButton("Refresh")
 
     def pages_update() -> None:
         instance = instances[combo_instance.currentText()]
@@ -321,6 +322,7 @@ def window_build(
     if instances:
         combo_instance.currentTextChanged.connect(pages_update)
         combo_time.currentTextChanged.connect(pages_update)
+        button_refresh.clicked.connect(pages_update)
         pages_update()
     else:
         widget_stack.addWidget(
@@ -339,8 +341,9 @@ def window_build(
     widget_main = QWidget()
     widget_main.setStyleSheet(STYLE_SHEET)
     layout_selectors = QHBoxLayout()
-    layout_selectors.addWidget(combo_instance)
-    layout_selectors.addWidget(combo_time)
+    layout_selectors.addWidget(combo_instance, 1)
+    layout_selectors.addWidget(combo_time, 1)
+    layout_selectors.addWidget(button_refresh)
     layout_buttons = QHBoxLayout()
     layout_buttons.addWidget(button_previous)
     layout_buttons.addWidget(button_next)

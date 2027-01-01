@@ -20,6 +20,7 @@ Template
 ### Added
 - Support for self-hosted Umami, with a selector between the self-hosted instance and Umami Cloud
 - Time range selector: today, yesterday, the last 7 days (default) and the last 30 days
+- "Refresh" button, which loads the data of the selected instance and time range again
 - Readable messages when the API key is rejected or Umami does not answer, instead of a crash
 - Additional licence terms (attribution, name) in `NOTICE`
 - `TO-DO.md`, changelog and code owners templates
